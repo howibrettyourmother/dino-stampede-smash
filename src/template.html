@@ -42,7 +42,7 @@ canvas{display:block;position:fixed;left:0;top:0;touch-action:none}</style></hea
 <script>(document.fonts&&document.fonts.load?document.fonts.load('800 20px Baloo2Z'):Promise.resolve()).catch(function(){}).then(function(){
 /*__GAME__*/
 });</script>
-<script>if('serviceWorker' in navigator)addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})});</script>
+<script>if('serviceWorker' in navigator)addEventListener('load',function(){navigator.serviceWorker.register('sw.js?v=%CACHE%').catch(function(){})});</script>
 <script>/*kids-play*/setTimeout(function(){try{var L=localStorage,SS=sessionStorage,q=location.search,U='https://kids-play-log.brettwilson08.workers.dev/e',QK='kidsPlayQ',test=/[?&]tracktest\b/.test(q);
 if(/[?&]notrack\b/.test(q)){try{L.kidsNoTrack='1'}catch(x){}return}if(/[?&]track=1\b/.test(q))try{L.removeItem('kidsNoTrack')}catch(x){}
 if(!test&&(L.kidsNoTrack||navigator.webdriver||/headless|phantomjs|lighthouse|bot\b|crawler|spider/i.test(navigator.userAgent)))return;
@@ -108,7 +108,7 @@ b.addEventListener('mousedown',down);b.addEventListener('mouseup',up);b.addEvent
 ['pointerdown','pointerup','click'].forEach(function(n){b.addEventListener(n,stop)});
 function add(){document.body.appendChild(b);document.body.appendChild(hint);watchOffl()}if(document.body)add();else addEventListener('DOMContentLoaded',add)})();</script>
 
-<script src="../audio/pack.js?v=20261120el2"></script>
+<script src="audio/pack.js?v=20261127refine"></script>
 <script>
 (function(){
   function musicGain(){
@@ -132,7 +132,7 @@ function add(){document.body.appendChild(b);document.body.appendChild(hint);watc
   var kid='alex';
   try{var q=new URLSearchParams(location.search); kid=q.get('kid')||q.get('mode')||'alex';}catch(e){}
   if(kid!=='zoe') kid='alex';
-  if(window.KVX) KVX.init({base:'../audio/', getCtx:getCtx, musicGain:musicGain, kid:kid, v:'20261120el2', preload:['sfx/ui_click','sfx/correct','sfx/win','sfx/pop','sfx/jump']});
+  if(window.KVX) KVX.init({base:'audio/', getCtx:getCtx, musicGain:musicGain, kid:kid, v:'20261127refine', preload:['sfx/ui_click','sfx/correct','sfx/win','sfx/pop','sfx/jump','sfx/thud','sfx/boing','sfx/splash','sfx/sparkle','sfx/star','sfx/levelup']});
   function wrap(obj, name, sfx){
     if(!obj||typeof obj[name]!=='function') return;
     var orig=obj[name];
